@@ -1,0 +1,135 @@
+/* GENERAL PAGE STYLE */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #25364a;
+}
+
+/* HEADER */
+
+header {
+    background-color: #192d46;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    margin: 5px;
+}
+
+/* NAVIGATION MENU */
+
+nav {
+    background-color: #263e5b;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 15px;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 85%;
+    margin: 25px auto;
+}
+
+/* SECTIONS */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border: 1px solid #e1e6ed;
+}
+
+/* HEADINGS */
+
+h2 {
+    color: #192d46;
+    border-bottom: 2px solid #dce5ef;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #294c73;
+    margin-bottom: 5px;
+}
+
+/* PARAGRAPHS */
+
+p {
+    font-size: 15px;
+}
+
+/* PROFILE PHOTO */
+
+.photo-area {
+    text-align: center;
+}
+
+.profile-photo {
+    width: 145px;
+    border: 3px solid #dce5ef;
+}
+
+/* SKILLS LIST */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* PROJECTS */
+
+.project {
+    background-color: #f7f9fc;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #e1e6ed;
+}
+
+/* CONTACT */
+
+#contact a {
+    color: #294c73;
+}
+
+/* DOWNLOAD CV */
+
+#cv {
+    text-align: center;
+}
+
+#cv h2 {
+    text-align: left;
+}
+
+#cv a {
+    color: #294c73;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #192d46;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
