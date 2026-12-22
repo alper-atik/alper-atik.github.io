@@ -1,0 +1,540 @@
+/* =====================================================
+   style.css – Brew House
+   rem for text and spacing, % and max-width for layout,
+   px for borders. Flexbox for layout, media queries for screens.
+   ===================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #2b2b2b;
+  line-height: 1.5;
+}
+
+a {
+  color: #6f4e37;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 90%;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2b2b2b;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #6f4e37;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.main-nav a {
+  color: #2b2b2b;
+  text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #6f4e37;
+  font-weight: bold;
+}
+
+.cart-count {
+  background-color: #6f4e37;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 0 0.5em;
+  font-size: 0.8rem;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5em 1.2em;
+  border: none;
+  border-radius: 4px;
+  background-color: #6f4e37;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: #563b29;
+}
+
+.btn.secondary {
+  background-color: transparent;
+  color: #2b2b2b;
+  border: 1px solid #cccccc;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background-color: #f5efe8;
+  padding: 3rem 0;
+}
+
+.hero h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0 0 0.5rem;
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 2rem 0;
+}
+
+section h2 {
+  font-size: 1.5rem;
+}
+
+/* ---------- Weather box ---------- */
+.weather-box {
+  margin-bottom: 1rem;
+}
+
+.weather-box p {
+  margin: 0.25rem 0;
+}
+
+.credit {
+  font-size: 0.8rem;
+  color: #777777;
+}
+
+/* ---------- Product cards ---------- */
+/* 4 cards in a row: 4 x 23.5% + 3 gaps x 2% = 100% */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2%;
+  row-gap: 1.5rem;
+}
+
+.product-card {
+  width: 23.5%;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.product-card h3 {
+  font-size: 1rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.product-card .price {
+  font-weight: bold;
+  margin: 0;
+}
+
+.product-card .price-row {
+  margin-bottom: 0.75rem;
+}
+
+.product-card .btn {
+  margin-top: auto;
+}
+
+/* ---------- Shop filters ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.filter-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.filters input,
+.filters select {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.4em;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #777777;
+}
+
+/* ---------- Product detail page ---------- */
+.detail {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.detail img {
+  width: 50%;
+  height: auto;               /* keep the right shape when the width changes */
+  border-radius: 6px;
+}
+
+.detail-info {
+  width: 50%;
+}
+
+.detail-info h1 {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.detail-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.detail-info input {
+  width: 5rem;
+  margin: 0 0.75rem 0 0.5rem;
+}
+
+/* ---------- Forms (account, about, cart) ---------- */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.form-row .form-box {
+  width: 48%;
+}
+
+.form-box {
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  max-width: 40rem;
+}
+
+.form-box h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea,
+.qty-input,
+.detail-info input {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.4em;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"],
+.form-box select,
+.form-box textarea {
+  width: 100%;
+}
+
+.form-box .btn {
+  margin-top: 1rem;
+}
+
+.form-box fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form-box legend {
+  font-weight: bold;
+}
+
+.form-msg {
+  color: #6f4e37;
+  font-weight: bold;
+}
+
+.error {
+  color: #b3261e;
+  font-size: 0.9rem;
+  margin: 0.25rem 0 0;
+}
+
+/* Google user card (ids from the Lecture 12 demo set) */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.user img {
+  border-radius: 50%;
+}
+
+.user-name {
+  font-weight: bold;
+  margin: 0;
+}
+
+/* ---------- Cart table ---------- */
+.table-wrap {
+  overflow-x: auto;           /* the table can scroll sideways on phones */
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-table th,
+.cart-table td {
+  text-align: left;
+  padding: 0.75rem 0.5rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Prices stay on one line ("195 ₺", not "195" and "₺" on two lines) */
+.cart-table td {
+  white-space: nowrap;
+}
+
+/* ...but long product names may wrap */
+.cart-table td:first-child {
+  white-space: normal;
+}
+
+.qty-input {
+  width: 4.5rem;
+}
+
+.cart-total {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-align: right;
+}
+
+/* ---------- Stars and wishlist (bonus) ---------- */
+.stars {
+  color: #d49a1e;
+  margin: 0 0 0.25rem;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wish-btn,
+.star-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  line-height: 1;
+  padding: 0.25rem;
+}
+
+.wish-btn {
+  color: #c0392b;
+}
+
+.star-btn {
+  color: #d49a1e;
+  font-size: 1.8rem;
+}
+
+.rate-box {
+  margin-top: 1.5rem;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 0.75rem;
+}
+
+.rate-box p {
+  margin: 0.25rem 0;
+}
+
+#detailWishBtn {
+  margin-top: 0.75rem;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid #e5e5e5;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #777777;
+}
+
+/* ---------- Dark mode ---------- */
+body.dark {
+  background-color: #1e1e1e;
+  color: #eeeeee;
+}
+
+body.dark .logo,
+body.dark .main-nav a,
+body.dark .btn.secondary {
+  color: #eeeeee;
+}
+
+body.dark .hero {
+  background-color: #2a2622;
+}
+
+body.dark .site-header,
+body.dark .site-footer,
+body.dark .product-card {
+  border-color: #3a3a3a;
+}
+
+body.dark .form-box,
+body.dark .cart-table th,
+body.dark .cart-table td {
+  border-color: #3a3a3a;
+}
+
+body.dark .form-msg {
+  color: #d9b08c;
+}
+
+body.dark .logo span {
+  color: #d9b08c;
+}
+
+body.dark .form-box input,
+body.dark .form-box select,
+body.dark .form-box textarea,
+body.dark .filters input,
+body.dark .filters select,
+body.dark .qty-input,
+body.dark .detail-info input {
+  background-color: #2a2a2a;
+  color: #eeeeee;
+  border-color: #555555;
+}
+
+/* ---------- Laptops: 3 cards (3 x 32% + 2 x 2% = 100%) ---------- */
+@media (max-width: 1024px) {
+  .product-card {
+    width: 32%;
+  }
+}
+
+/* ---------- Tablets: 2 cards (2 x 49% + 2% = 100%) ---------- */
+@media (max-width: 768px) {
+  .product-card {
+    width: 49%;
+  }
+
+  .header-inner {
+    justify-content: center;
+  }
+
+  /* detail page and forms: one column */
+  .detail {
+    flex-direction: column;
+  }
+
+  .detail img,
+  .detail-info,
+  .form-row .form-box {
+    width: 100%;
+  }
+}
+
+/* ---------- Phones: 1 card ---------- */
+@media (max-width: 480px) {
+  .product-card {
+    width: 100%;
+  }
+
+  /* Cart table on phones: hide the 2nd column (Price), the subtotal
+     already shows it. nth-child is a pseudo-class selector (Lecture 5). */
+  .cart-table th:nth-child(2),
+  .cart-table td:nth-child(2) {
+    display: none;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .cart-table .btn {
+    font-size: 0.85rem;
+    padding: 0.4em 0.6em;
+  }
+
+  .qty-input {
+    width: 3.5rem;
+  }
+}
+
+/* The hidden attribute must always hide. It is the last rule,
+   so it wins over display: flex above. */
+[hidden] {
+  display: none;
+}

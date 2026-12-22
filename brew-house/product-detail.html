@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product – Brew House</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/detail.js" defer></script>
+  <script type="module" src="js/auth.js"></script>
+</head>
+<body>
+
+  <!-- ========== HEADER + NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Brew <span>House</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a>
+        <a href="wishlist.html">Favorites <span id="wishCount" class="cart-count">0</span></a>
+        <a href="about.html">About Us</a>
+        <a href="account.html" id="navAccount">Login / Account</a>
+        <button type="button" id="themeBtn" class="btn secondary">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ========== PRODUCT (filled by detail.js) ========== -->
+    <section id="productBox" class="detail">
+      <img id="detailImg" src="" alt="" width="600" height="450">
+      <div class="detail-info">
+        <p id="detailCategory" class="hint"></p>
+        <h1 id="detailName"></h1>
+        <p class="stars" id="detailStars"></p>
+        <p id="detailDescription"></p>
+        <p id="detailPrice" class="detail-price"></p>
+
+        <label for="qtyInput">Quantity</label>
+        <input type="number" id="qtyInput" min="1" max="10" value="1">
+        <button type="button" id="detailAddBtn" class="btn">Add to Cart</button>
+        <button type="button" id="detailWishBtn" class="btn secondary"></button>
+        <p id="detailMsg" class="form-msg"></p>
+
+        <!-- Rate this product (bonus): the stars are made by detail.js -->
+        <div class="rate-box">
+          <p>Your rating:</p>
+          <div id="rateStars"></div>
+          <p id="rateMsg" class="hint"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shown when no product was chosen -->
+    <section id="noProduct" hidden>
+      <h1>Product not found</h1>
+      <p>Please choose a product in the <a href="shop.html">shop</a>.</p>
+    </section>
+
+    <!-- ========== RELATED PRODUCTS ========== -->
+    <section id="relatedBox">
+      <h2>You may also like</h2>
+      <div id="relatedList" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Brew House · Alper Atik &amp; Emirhan Kızılhan · MIS326 Final Project</p>
+    </div>
+  </footer>
+
+</body>
+</html>

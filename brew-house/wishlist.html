@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorites – Brew House</title>
+  <link rel="icon" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script type="module" src="js/auth.js"></script>
+</head>
+<body>
+
+  <!-- ========== HEADER + NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Brew <span>House</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart <span id="cartCount" class="cart-count">0</span></a>
+        <a href="wishlist.html" class="active">Favorites <span id="wishCount" class="cart-count">0</span></a>
+        <a href="about.html">About Us</a>
+        <a href="account.html" id="navAccount">Login / Account</a>
+        <button type="button" id="themeBtn" class="btn secondary">Dark mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Your Favorites</h1>
+      <p>Your favorite drinks and products (wishlist). Save them with the ♡ button and order them again quickly.</p>
+      <p id="wishEmpty" hidden>You have no favorites yet. <a href="shop.html">Go to the shop</a> and click ♡ on a product.</p>
+      <div id="wishlistGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Brew House · Alper Atik &amp; Emirhan Kızılhan · MIS326 Final Project</p>
+    </div>
+  </footer>
+
+</body>
+</html>
